@@ -1,0 +1,29 @@
+# Baller Desktop Companion — Safety & Chaos Configuration
+
+[general]
+character_name = "Baller"
+scale = 1.0
+fps_limit = 60
+idle_fps_limit = 20 # Drop FPS when system is idle to save GPU/battery
+
+[chaos]
+level = 1 # 0 = Passive, 1 = Playful/Standard, 2 = Chaotic Menace
+allow_cursor_knockback = true
+cursor_knockback_cooldown_seconds = 90
+allow_window_nudge = true
+window_nudge_max_pixels = 20
+allow_window_close = false # NUCLEAR: Hard disabled by default; falls back to minimize when false
+
+[audio]
+master_volume = 0.6
+enable_rage_sfx = true
+
+[productivity_enforcer]
+enabled = false
+continuous_work_limit_minutes = 90
+action = "minimize_window" # options: "warning_throw", "minimize_window", "helicopter_snipe"
+
+[blacklist]
+# Baller will NEVER move, minimize, close, or target these processes or titles
+process_names = ["Taskmgr.exe", "devenv.exe", "Code.exe", "LockApp.exe", "explorer.exe"]
+window_titles = ["Windows Security", "Task Manager"]

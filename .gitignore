@@ -1,0 +1,33 @@
+# Godot 4 + .NET / C#
+.godot/
+.mono/
+data_*/
+*.translation
+*.tmp
+
+# C# / MSBuild / Visual Studio / Rider
+bin/
+obj/
+.vs/
+.idea/
+*.user
+*.suo
+*.sln.docstates
+
+# Exported standalone binaries (publish via GitHub Releases instead of git history)
+build/
+dist/
+*.exe
+*.pck
+*.console.exe
+
+# Blender backups & scratch renders
+*.blend1
+*.blend2
+art_src/scratch_renders/
+
+# OS & logs
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.log
